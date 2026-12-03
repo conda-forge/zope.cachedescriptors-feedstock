@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "6.0"
+  version: "6.1"
 
 package:
   name: zope.cachedescriptors
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/z/zope.cachedescriptors/zope_cachedescriptors-${{ version }}.tar.gz
-  sha256: 9bb2a04fd0037a861a8e368e51aa60a3b9d2f4ccbf7b793070df5cc79dde1f74
+  sha256: 1dfde13fc82c00434cf45c1779f52f862f6b510b71d7d0e846da830c97269c6d
 
 build:
   number: 0
